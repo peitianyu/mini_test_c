@@ -18,7 +18,6 @@ TEST(math, add) {
 - **TinyCC**：自动切换为 `__attribute__((constructor))` 构造器注册（详见「tcc 支持」）
 - 交互式选择：列出全部测试，输入编号跑单个，`0` 跑全部，回车退出
 - 断言失败打印 `FAIL 文件:行号  条件` 并以 `exit(1)` 退出（便于 CI 判断）
-- 带彩色输出
 
 ## 快速开始
 
@@ -49,8 +48,8 @@ tcc -DMINITEST_IMPLEMENTATION test_main.c sample_tests.c -o test_bin
  5 : bool.true_case
  6 : bool.false_case
 # (0=all, ENTER=quit): 0
-[ RUN ] math.add
-[  OK ] math.add
+[RUN] math.add
+[OK] math.add
 ...
 FAIL sample_tests.c:19  strcmp(("abc"),("xyz")) == 0   # exit 1
 ```

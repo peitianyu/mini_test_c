@@ -1,20 +1,8 @@
 #ifdef MINITEST_IMPLEMENTATION
 #include "minitest.h"
-
-int g_argc;
-char **g_argv;
-int main(int argc, char **argv) {
-    RUN_ALL_TESTS(argc, argv);
-    return 0;
-}
-
-#else 
-
-#include "stdio.h"
-
-int main() {
-    printf("hello main\n");
-    return 0;
-}
-
-#endif 
+int g_argc; char **g_argv;
+int main(int argc, char **argv) { RUN_ALL_TESTS(argc, argv); return 0; }
+#else
+#include <stdio.h>
+int main(void) { puts("hello main"); return 0; }
+#endif
