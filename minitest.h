@@ -19,7 +19,7 @@ extern char **g_argv;
 #define TEST(suite, name)                       \
     static void suite##_##name(void);           \
     static const Test __t_##suite##name         \
-        __attribute__((section("testsec"))) = { \
+        __attribute__((used, section("testsec"))) = { \
             #suite "." #name, suite##_##name }; \
     static void suite##_##name(void)
 
